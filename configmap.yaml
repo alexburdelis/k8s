@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-configmap
+  namespace: default
+data:
+  APP_VERSION: "1.0.0"
+  LOG_LEVEL: "INFO"
+  ENVIRONMENT: "development"
+  WORKERS: "2"
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
