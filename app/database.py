@@ -3,7 +3,7 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
 #URL de conexão com o banco de dados PostgreSQL
-DATABASE_URL = "postgresql://postgres:alex@postgres-service:5432/postgres"
+DATABASE_URL = "postgresql://postgres:SUA_SENHA@postgres-service:5432/postgres"
 
 engine = create_engine(DATABASE_URL)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
